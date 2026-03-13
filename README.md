@@ -1,6 +1,8 @@
 # Template para Trabalhos Acadêmicos da UFLA 🎓
 Um template em LaTex para a criação de trabalhos acadêmicos seguindo o Manual de Normalização e Estrutura de Trabalhos Acadêmicos da UFLA.
 Essa é uma versão atualizada para a 6ª edição do manual (2025).  
+Como não consegui utilizar gratuitamente o site overleaf criei esta versão utilizando o VSCode, instalei os programa MikTex, Perl e criei um arquivo compilador "compiler.sh" com os locais dos arquivos, pois o macbook não estava localizando os arquivos necessários.
+
 
 [PDF de exemplo](https://github.com/joaopaulo7/Template-Trabalhos-Academicos-UFLA/blob/main/tempufla_main.pdf)
 
